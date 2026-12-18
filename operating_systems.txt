@@ -1,0 +1,6 @@
+A process is a program in execution, and it has its own address space, program counter, registers and stack. A thread is a lightweight unit of execution that shares the address space of its parent process.
+The scheduler decides which process runs on the CPU next. Round robin scheduling gives each process a fixed time quantum and rotates through the ready queue, which makes it fair for time-sharing systems.
+A deadlock occurs when a set of processes are each waiting for resources held by another process in the set. The four necessary conditions are mutual exclusion, hold and wait, no preemption and circular wait.
+A semaphore is a synchronization variable used to control access to a shared resource by multiple processes. A mutex is a locking mechanism that allows only one thread to enter a critical section at a time.
+Virtual memory lets a system run programs larger than physical memory by keeping only the needed pages in RAM. A page fault occurs when a process accesses a page that is not currently loaded in memory.
+Paging divides memory into fixed-size blocks called pages, which removes external fragmentation. Segmentation divides memory into variable-size logical segments such as code, data and stack.

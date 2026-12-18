@@ -1,0 +1,6 @@
+Encapsulation is the bundling of data and the methods that operate on that data into a single unit called a class. Access specifiers such as private, protected and public control which parts of a class can be accessed from outside.
+Inheritance allows a derived class to acquire the properties and behaviors of a base class. It promotes code reuse and models an is-a relationship between classes.
+Polymorphism means one interface with many forms. Compile-time polymorphism is achieved with function overloading and operator overloading, while runtime polymorphism is achieved with virtual functions and base-class pointers.
+Abstraction hides complex implementation details and exposes only the essential features. In C++ it is implemented using abstract classes that contain at least one pure virtual function.
+A constructor is a special member function that is automatically called when an object of a class is created. It has the same name as the class and no return type.
+A destructor is called automatically when an object goes out of scope or is deleted. It is named with a tilde before the class name and is used to release resources such as dynamically allocated memory.

@@ -1,0 +1,6 @@
+Photosynthesis is the process by which green plants, algae and some bacteria convert light energy into chemical energy stored in glucose. It takes place mainly in the chloroplasts of leaf cells.
+Chlorophyll is the green pigment that absorbs light, mostly in the red and blue wavelengths, and reflects green light. It is found in the thylakoid membranes inside the chloroplast.
+The light-dependent reactions occur in the thylakoid membranes. Light splits water molecules, releasing oxygen as a by-product and producing ATP and NADPH.
+The Calvin cycle occurs in the stroma of the chloroplast. It uses ATP and NADPH from the light reactions to fix carbon dioxide into glucose, and it does not need light directly.
+Stomata are tiny pores on the leaf surface that allow carbon dioxide to enter and oxygen to leave. Guard cells open and close the stomata to control gas exchange and water loss.
+The overall equation of photosynthesis is six carbon dioxide plus six water, in the presence of light, producing one glucose and six oxygen molecules.
